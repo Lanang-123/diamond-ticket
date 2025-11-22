@@ -1,7 +1,10 @@
 import axios from 'axios';
 
+// Sesuaikan nama variabel dengan yang ada di .env (NEXT_PUBLIC_... atau REACT_APP_...)
+const baseURL = process.env.NEXT_PUBLIC_API_BASE_URL;
+
 const apiClient = axios.create({
-  baseURL: 'https://9a2d1bd55a4e.ngrok-free.app/v1',
+  baseURL: baseURL,
 });
 
 apiClient.interceptors.request.use(

@@ -238,7 +238,7 @@ function CheckoutPageContent() {
                   color: 'green' 
               });
               // Redirect ke riwayat order untuk melihat status pending/sukses
-              router.push('/orders/history'); 
+              router.push('/my-tickets'); 
           },
           onPending: function(result: any) {
                notifications.show({ 
@@ -246,7 +246,7 @@ function CheckoutPageContent() {
                    message: `Silakan selesaikan pembayaran. Cek riwayat order untuk detail.`, 
                    color: 'yellow' 
                });
-               router.push('/orders/history');
+               router.push('/my-tickets');
           },
           onError: function(result: any) {
                notifications.show({ 
